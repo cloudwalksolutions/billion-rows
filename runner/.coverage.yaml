@@ -1,0 +1,12 @@
+profile: cover.out
+
+local-prefix: "billion-rows-runner"
+
+threshold:
+  file: 100
+  package: 100
+  total: 100
+
+exclude:
+  paths:
+    - main.go

@@ -1,0 +1,10 @@
+{
+  "name": "javascript",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Walker O'Brien",
+  "license": "MIT",
+  "dependencies": {
+    "csv-parser": "^3.1.0"
+  }
+}
